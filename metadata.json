@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Hamburgueria e KDS",
+  "description": "Sistema completo para gerenciamento de pedidos, cozinha (KDS), entregas e controle de estoque de insumos de hamburgueria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
